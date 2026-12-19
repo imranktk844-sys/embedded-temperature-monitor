@@ -4,7 +4,9 @@ AI-assisted C++17 room-temperature monitor with a local LED alarm. The core keep
 
 ## Run the host demo and tests
 
-From this directory:
+Run the entire host verification suite with `sh check.sh` (C++17 compiler required). The script leaves no binaries in the repository and checks both CLI rejection paths.
+
+To run the demo and test binaries individually, from this directory:
 
 ```sh
 g++ -std=c++17 -Wall -Wextra -Werror demo.cpp -o /tmp/room-monitor
