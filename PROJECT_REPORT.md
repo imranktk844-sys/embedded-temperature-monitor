@@ -21,7 +21,7 @@ The host CLI takes values in hundredths of a degree Celsius. For example, four s
 | Two CLI rejection checks | Non-numeric and out-of-range inputs returned non-zero exit codes. |
 | Physical ESP32 and TMP36 | Not tested; host harness uses Arduino API stubs and does not model real ADC behavior. |
 
-Reproduce the demo and tests with the commands in [README.md](README.md). Source: [monitor core](monitor.hpp), [ESP32 sketch](esp32_room_monitor/esp32_room_monitor.ino), and [adapter tests](host_test/adapter_tests.cpp).
+Run all host checks with `sh check.sh`. Reproduce the demo separately with the commands in [README.md](README.md). Source: [monitor core](monitor.hpp), [ESP32 sketch](esp32_room_monitor/esp32_room_monitor.ino), and [adapter tests](host_test/adapter_tests.cpp).
 
 ## Limits and next step
 The sketch restricts usable voltage to 150–1750 mV (about −35 to 125 °C); it cannot detect every disconnected-sensor condition. This is a learning lab, not a safety alarm. Next, compile with the ESP32 board toolchain and check the LED and temperature reading against a reference thermometer on a real board.
